@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kompos Kita - Bank Sampah Organik</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<!-- Menghubungkan file CSS -->
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="logo" href="#beranda">Kompos Kita</a>
+<div class="menu"><a href="#beranda">Beranda</a><a href="#tentang">Tentang</a><a href="#harga">Poin Bahan</a><a href="#kalkulator">Kalkulator</a><a href="#edukasi">Edukasi</a><a href="#layanan">Layanan</a><a href="#kontak">Kontak</a><button class="poinbtn" id="poinBtn" type="button" aria-haspopup="dialog">⭐ <b id="poinNav">0</b> poin</button></div>
+</nav></div></header>
+
+<section class="hero" id="beranda"><div class="wrap">
+<div class="grid">
+<div>
+<h1>Sisa Makanan Jangan Dibuang, <span style="color:var(--hijau)">Yuk Tukar Jadi Poin!</span></h1>
+<p>Mau dijemput ke rumah atau antar sendiri ke titik kumpul terdekat, semuanya gampang. Kumpulkan sampah organikmu dan nikmati poin yang didapatkan.</p>
+<div class="cta"><a class="btn gold" href="#kalkulator">Yuk, Hitung Tukar Poin</a><a class="btn ghost" href="#edukasi">Kenalan dengan Kompos</a></div>
+<div class="pills"><span>🌱 Peduli lingkungan</span><span>⭐ Dapat poin tiap setor</span><span>🛒 Bisa tukar kebutuhan rumah</span></div>
+</div>
+<div class="fig">
+<img src="assets/images/hero-kompos.svg" alt="Ilustrasi komposter dengan sisa sayur dan tanaman yang tumbuh">
+<div class="fchip" style="left:0;top:12%">🍂 Sisa dapur jadi kompos</div>
+<div class="fchip" style="right:0;bottom:10%">⭐ Setor, langsung dapat poin</div>
+</div>
+</div>
+</div></section>
+
+<section id="tentang"><div class="wrap"><div class="about">
+<div>
+<h2>Tentang publikasi ini</h2>
+<p>Kompos adalah pupuk alami hasil pelapukan sisa organik seperti sayur, buah, daun, dan kotoran ternak. Prosesnya dibantu mikroorganisme, dan hasilnya berupa tanah subur berwarna gelap yang tidak berbau busuk.</p>
+<p>Di banyak rumah tangga di Indonesia, sisa dapur dan sisa kebun langsung dibuang ke tempat sampah dan berakhir di TPA. Padahal sampah organik bisa diolah sendiri di lingkungan kita. Publikasi ini mengajak warga untuk memilah, menyetor, dan memakai kembali sampah organik sebagai kompos.</p>
+<p>Kami berharap setiap RT, sekolah, dan kelompok tani bisa memulai dari langkah kecil: memilah sampah dari rumah.</p>
+</div>
+<div class="facts">
+<div class="card"><h4>Untuk lingkungan</h4><p class="small">Sampah di TPA berkurang, dan gas metana dari sampah yang membusuk ikut turun.</p></div>
+<div class="card"><h4>Untuk tanah dan tanaman</h4><p class="small">Tanah lebih gembur, menyimpan air lebih baik, dan tanaman tumbuh sehat.</p></div>
+<div class="card"><h4>Untuk masyarakat</h4><p class="small">Hemat beli pupuk, lingkungan lebih bersih, dan ada peluang usaha kompos.</p></div>
+</div>
+</div>
+<h3 id="sdgs" style="margin-top:64px">Kompos dan SDGs</h3>
+<p class="sdg-intro">SDGs (Sustainable Development Goals) atau Tujuan Pembangunan Berkelanjutan adalah 17 tujuan global yang disepakati negara-negara anggota PBB pada 2015, dengan target tercapai pada 2030. Tujuannya satu: kehidupan yang lebih baik bagi semua orang tanpa merusak bumi. Mengompos di rumah ikut menyumbang pada lima tujuan berikut.</p>
+<div class="sdg">
+<div class="card"><span class="tag s2">SDG 2</span><h4>Tanpa kelaparan</h4><p class="small">Kompos menyuburkan tanah sehingga pertanian dan kebun pangan keluarga lebih produktif tanpa bergantung penuh pada pupuk kimia.</p></div>
+<div class="card"><span class="tag s11">SDG 11</span><h4>Kota dan permukiman berkelanjutan</h4><p class="small">Pengelolaan sampah dari lingkup RT/RW membuat lingkungan lebih bersih dan beban TPA berkurang.</p></div>
+<div class="card"><span class="tag s12">SDG 12</span><h4>Konsumsi dan produksi bertanggung jawab</h4><p class="small">Sisa makanan dan sampah organik tidak dibuang percuma, tetapi dipakai kembali menjadi pupuk.</p></div>
+<div class="card"><span class="tag s13">SDG 13</span><h4>Penanganan perubahan iklim</h4><p class="small">Sampah organik yang dikomposkan dengan baik membantu menekan gas metana dari TPA.</p></div>
+<div class="card"><span class="tag s15">SDG 15</span><h4>Ekosistem daratan</h4><p class="small">Tanah yang sehat menopang tanaman dan makhluk hidup di dalamnya, serta mengurangi pencemaran dari pupuk kimia.</p></div>
+<div class="card"><h4>Apa peran kita?</h4><p class="small">Tidak perlu menunggu program besar. Memilah sampah dapur dan menyetorkannya sudah menjadi kontribusi nyata.</p></div>
+</div>
+<div class="note"><b>Contoh dampaknya:</b> satu keluarga yang rutin memilah sampah dapur ikut mengurangi sampah ke TPA, mendapat kompos untuk tanamannya, dan memberi contoh bagi tetangga.</div>
+</div></section>
+
+<section id="harga"><div class="wrap">
+<h2>Poin bahan organik</h2>
+<p class="small">Setiap kilogram bahan yang kamu setor memberi poin. Jumlah poin di bawah adalah contoh, silakan sesuaikan.</p>
+<span class="chip">3 Jenis Sampah</span>
+<div id="grupHarga"></div>
+<div class="tolak"><b>Tidak kami terima:</b> daging, tulang, ikan, produk susu, minyak dan makanan berlemak, kotoran anjing/kucing, plastik, kaca, dan logam.</div>
+</div></section>
+
+<section id="kalkulator"><div class="wrap">
+<h2>Kalkulator tukar poin</h2>
+<p>Pilih bahan, masukkan berat, lalu tambahkan ke daftar. Total poin dihitung otomatis.</p>
+<div class="pl">
+<div class="card"><h3 id="poin">Cara dapat poin</h3>
+<p class="small">Poin dihitung dari berat dan jenis bahan yang kamu tukar, lihat poin per kg di bagian Poin Bahan. Poin tambahan menanti kalau sampahmu rapi dan kamu mengajak tetangga.</p>
+<ul class="list">
+<li><span>Sampah terpilah rapi</span><span class="pts">+20 poin</span></li>
+<li><span>Ajak teman daftar</span><span class="pts">+50 poin</span></li>
+<li><span>Penyetor terbanyak bulan ini</span><span class="pts">Bonus bulanan</span></li>
+</ul></div>
+<div class="card"><h3>Level anggota</h3>
+<p class="small">Kumpulkan poin dari setiap kali tukar untuk naik level.</p>
+<div class="levels">
+<div><span>Pemula</span><b>0–99 poin</b></div>
+<div><span>Aktif</span><b>100–499 poin</b></div>
+<div><span>Pahlawan Kompos</span><b>500+ poin</b></div>
+</div></div>
+</div>
+<div class="card calc">
+<div class="row">
+<div><label for="bahan">Bahan</label><select id="bahan"></select></div>
+<div><label for="kg">Berat (kg)</label><input id="kg" type="number" min="0.1" step="0.1" value="1"></div>
+<button class="btn" id="tambah" type="button">Tambah</button>
+</div>
+<ul class="list" id="daftar"><li class="small"><span>Belum ada bahan. Tambahkan dulu.</span></li></ul>
+<div class="total"><span>Total berat</span><span class="n" id="rp">0 kg</span></div>
+<label class="chk"><input type="checkbox" id="rapi"> Sampah sudah terpilah rapi (+20 poin)</label>
+<div class="total"><span>Poin</span><span class="pts" id="poinTotal">0</span></div>
+<div class="acts" style="border:0;padding-top:12px"><button class="btn gold" id="simpan" type="button">Tukar sekarang</button><button class="btn ghost" id="reset" type="button">Kosongkan</button></div>
+</div>
+</div></section>
+
+<section class="alt" id="edukasi"><div class="wrap">
+<h2>Edukasi dan tips memilah sampah organik</h2>
+<p class="small" style="max-width:68ch">Kompos yang bagus dimulai dari sampah yang dipilah dengan benar. Pelajari cara membedakan jenis sampah dan membiasakan diri memilah dari dapur sendiri.</p>
+
+<h3 class="sub">Mengapa sampah perlu dipilah?</h3>
+<div class="tips">
+<div class="card"><h4>Volume sampah besar</h4><p class="small">Sampah dapur yang tercampur dengan jenis lain membuat volume sampah rumah tangga cepat menumpuk.</p></div>
+<div class="card"><h4>Bau dan gas metana</h4><p class="small">Sampah organik yang membusuk tanpa udara di TPA menimbulkan bau dan melepaskan gas metana.</p></div>
+<div class="card"><h4>TPA makin penuh</h4><p class="small">Sampah yang tidak dikelola dari sumbernya mempercepat penuhnya tempat pembuangan akhir.</p></div>
+<div class="card"><h4>Bahan bernilai terbuang</h4><p class="small">Sampah yang bisa dikomposkan atau didaur ulang jadi percuma kalau tercampur.</p></div>
+</div>
+
+<h3 class="sub">Kenali sampah organik</h3>
+<div class="pl" style="margin-top:0">
+<div class="card"><h4>Apa itu sampah organik?</h4>
+<p class="small">Sisa makhluk hidup, baik tumbuhan maupun hewan, yang mudah membusuk dan diurai secara alami oleh mikroorganisme tanah.</p>
+<ul class="cl">
+<li>Sisa sayur, mentah maupun matang</li>
+<li>Kulit dan biji buah</li>
+<li>Daun kering dan rumput taman</li>
+<li>Ampas kopi dan ampas teh</li>
+<li>Cangkang telur yang dihancurkan</li>
+<li>Sisa nasi dan roti</li>
+</ul></div>
+<div class="card"><h4>Mau diapakan?</h4>
+<p class="small">Sampah organik tidak perlu dibuang. Ada beberapa cara mengolahnya:</p>
+<ul class="cl">
+<li>Dijadikan kompos di pekarangan atau di ember komposter</li>
+<li>Dimasukkan ke lubang biopori untuk menjaga air tanah</li>
+<li>Dibuat Eco-Enzyme sebagai pembersih alami</li>
+<li>Disetor ke bank sampah organik kami dan ditukar poin</li>
+</ul>
+<p class="small" style="margin-top:12px">Untuk kompos rumahan, hindari daging, tulang, ikan, dan makanan berminyak karena mengundang hama dan bau.</p></div>
+</div>
+
+<h3 class="sub">Langkah mudah memilah sampah</h3>
+<div class="steps s4">
+<div class="card"><h4>Siapkan wadah terpisah</h4><p class="small">Sediakan tempat sampah sendiri untuk organik, anorganik, dan residu.</p></div>
+<div class="card"><h4>Pilah langsung dari sumber</h4><p class="small">Saat memasak atau setelah makan, sisa sayur dan kulit buah langsung masuk wadah organik. Jangan dicampur dalam satu kantong kresek.</p></div>
+<div class="card"><h4>Bilas dan keringkan anorganik</h4><p class="small">Botol, kaleng, dan wadah plastik dibilas dulu supaya tidak bau dan siap didaur ulang.</p></div>
+<div class="card"><h4>Olah atau setorkan</h4><p class="small">Organik dikomposkan atau disetor ke kami, anorganik disetor ke bank sampah.</p></div>
+</div>
+
+<h3 class="sub">Panduan pilah tiga wadah</h3>
+<div class="sdg">
+<div class="card"><h4>🌿 Sampah organik</h4><p class="small">Sisa hayati yang mudah terurai. Olah jadi kompos atau Eco-Enzyme.</p>
+<ul class="cl"><li>Sisa sayur dan kulit buah</li><li>Daun kering dan rumput</li><li>Ampas kopi dan teh</li><li>Cangkang telur</li><li>Sisa nasi dan roti</li></ul></div>
+<div class="card"><h4>♻️ Sampah anorganik</h4><p class="small">Bahan kering yang bisa didaur ulang. Bersihkan lalu setor ke bank sampah.</p>
+<ul class="cl"><li>Botol dan gelas plastik bersih</li><li>Kardus, kertas, dan koran</li><li>Kaleng minuman dan makanan</li><li>Botol kaca</li><li>Kemasan plastik tebal</li></ul></div>
+<div class="card"><h4>⚠️ Residu dan B3</h4><p class="small">Berbahaya atau sulit didaur ulang. Simpan dalam wadah tertutup rapat.</p>
+<ul class="cl no"><li>Popok dan pembalut bekas</li><li>Pecahan kaca tajam</li><li>Deterjen dan pestisida</li><li>Obat kedaluwarsa dan masker</li><li>Puntung rokok dan styrofoam</li></ul></div>
+</div>
+
+<h3 class="sub">Tips memilah di rumah</h3>
+<div class="sdg">
+<div class="card"><h4>Minimal tiga wadah</h4><p class="small">Organik, anorganik, dan residu, supaya tidak ada yang tercampur.</p></div>
+<div class="card"><h4>Bilas sebelum disetor</h4><p class="small">Plastik dan kaleng yang bersih dan kering lebih mudah diterima bank sampah.</p></div>
+<div class="card"><h4>Cacah kecil-kecil</h4><p class="small">Sampah organik yang dipotong kecil lebih cepat menjadi kompos.</p></div>
+<div class="card"><h4>Jauhkan bahan berbahaya</h4><p class="small">Baterai, obat, dan cairan kimia jangan dicampur dengan sampah umum.</p></div>
+<div class="card"><h4>Ajak seluruh keluarga</h4><p class="small">Biasakan semua anggota keluarga memilah sejak dari dapur.</p></div>
+<div class="card"><h4>Manfaatkan hasilnya</h4><p class="small">Pakai sampah organik untuk kompos, Eco-Enzyme, atau setor untuk dapat poin.</p></div>
+</div>
+
+<div class="note">Materi dirangkum dari panduan pemilahan sampah organik dan anorganik oleh KKN-T IDBU 52 UNDIP di Kelurahan Mijen, Semarang. <a href="https://ppid.mijen.semarangkota.go.id/proklim/memilah-sampah/step-1/" target="_blank" rel="noopener">Baca artikel aslinya</a>.</div>
+</div></section>
+
+<section id="layanan"><div class="wrap">
+<h2>Layanan</h2>
+<div class="svc">
+<div class="card"><h4>Jemput sampah organik</h4><p class="small">Jadwal mingguan per wilayah.</p></div>
+<div class="card"><h4>Jual kompos dan pupuk cair</h4><p class="small">Kemasan 1 kg, 5 kg, dan 25 kg.</p></div>
+<div class="card"><h4>Komposter dan aktivator</h4><p class="small">Ember komposter dan EM4.</p></div>
+<div class="card"><h4>Workshop</h4><p class="small">Untuk RT/RW, sekolah, dan kelompok tani.</p></div>
+<div class="card"><h4>Konsultasi</h4><p class="small">Tanya jawab seputar pengomposan.</p></div>
+</div></div></section>
+
+<section class="alt" id="kontak"><div class="wrap split">
+<div>
+<h2>Hubungi kami</h2>
+<p>Senin–Sabtu, 08.00–16.00 WIB<br>Jl. Contoh No. 1, Jakarta</p>
+<a class="btn" href="#kontak">Chat WhatsApp</a>
+</div>
+<div class="card form">
+<div><label for="n">Nama</label><input id="n" type="text"></div>
+<div><label for="e">Email</label><input id="e" type="email"></div>
+<div><label for="m">Pesan</label><textarea id="m" rows="4"></textarea></div>
+<button class="btn" type="button">Kirim pesan</button>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<div class="fgrid">
+<div><div class="flogo">Kompos Kita</div><p>Bank sampah organik untuk lingkungan yang bersih. Pilah, setor, dan tukar sampah dapurmu jadi poin.</p></div>
+<div><h4>Menu</h4><ul><li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#harga">Poin Bahan</a></li><li><a href="#kalkulator">Kalkulator</a></li><li><a href="#edukasi">Edukasi</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#kontak">Kontak</a></li></ul></div>
+<div><h4>Layanan</h4><ul><li>Jemput sampah organik</li><li>Jual kompos dan pupuk cair</li><li>Komposter dan aktivator</li><li>Workshop</li><li>Konsultasi</li></ul></div>
+<div><h4>Kontak</h4><ul><li>Jl. Contoh No. 1, Jakarta</li><li>Senin–Sabtu, 08.00–16.00 WIB</li><li>WhatsApp: 08xx-xxxx-xxxx</li></ul></div>
+</div>
+<div class="fbot">© 2026 Kompos Kita. Contoh desain untuk tugas web design.</div>
+</div></footer>
+
+<div class="ov" id="ov" hidden><div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
+<div class="mh"><div><h3 id="mt">Poin saya</h3><div class="small" id="lvl"></div></div><button class="x" id="tutup" type="button" aria-label="Tutup">✕</button></div>
+<div class="saldo"><span>Total poin</span><b id="saldoEl">0</b></div>
+<div class="tabs" role="tablist"><button role="tab" id="t1" type="button" aria-selected="true">Riwayat tukar</button><button role="tab" id="t2" type="button" aria-selected="false">Tukar poin</button></div>
+<div id="pRiw"></div><div id="pTukar" hidden></div>
+<button class="lnk" id="hapus" type="button">Hapus semua riwayat</button>
+</div></div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<!-- Menghubungkan file JavaScript (ditaruh paling bawah supaya semua elemen sudah ada) -->
+<script src="js/script.js"></script>
+</body>
+</html>

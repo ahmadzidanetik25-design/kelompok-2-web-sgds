@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 420">
+<ellipse cx="240" cy="205" rx="228" ry="192" fill="#F1F8E9"/>
+<circle cx="392" cy="72" r="46" fill="#F9A825" opacity=".25"/><circle cx="392" cy="72" r="30" fill="#F9A825"/>
+<ellipse cx="240" cy="388" rx="215" ry="20" fill="#8D6E63" opacity=".3"/>
+<path d="M0 0C-10-10-10-24 0-30C10-24 10-10 0 0Z" transform="translate(196 130) rotate(-35)" fill="#81C784"/>
+<path d="M0 0C-10-10-10-24 0-30C10-24 10-10 0 0Z" transform="translate(262 104) rotate(25)" fill="#4CAF50"/>
+<path d="M0 0C-10-10-10-24 0-30C10-24 10-10 0 0Z" transform="translate(296 140) rotate(60)" fill="#81C784"/>
+<rect x="150" y="190" width="180" height="190" rx="14" fill="#2E7D32"/>
+<rect x="140" y="168" width="200" height="34" rx="10" fill="#1B5E20"/>
+<rect x="224" y="156" width="32" height="14" rx="6" fill="#1B5E20"/>
+<rect x="176" y="230" width="128" height="8" rx="4" fill="#81C784" opacity=".6"/>
+<rect x="176" y="256" width="128" height="8" rx="4" fill="#81C784" opacity=".6"/>
+<rect x="176" y="282" width="128" height="8" rx="4" fill="#81C784" opacity=".6"/>
+<circle cx="240" cy="336" r="26" fill="#fff"/>
+<path d="M240 352C227 342 227 324 240 317C253 324 253 342 240 352Z" fill="#2E7D32"/><path d="M240 350V326" stroke="#fff" stroke-width="2"/>
+<path d="M56 332h92l-12 56H68z" fill="#8D6E63"/><rect x="50" y="322" width="104" height="14" rx="6" fill="#6D4C41"/>
+<circle cx="80" cy="316" r="14" fill="#F9A825"/>
+<ellipse cx="112" cy="314" rx="18" ry="9" fill="#81C784" transform="rotate(-15 112 314)"/>
+<path d="M124 322l24-14 3 9z" fill="#EF6C00"/>
+<ellipse cx="392" cy="388" rx="40" ry="9" fill="#6D4C41"/>
+<path d="M392 388C392 350 390 328 394 298" stroke="#2E7D32" stroke-width="6" fill="none" stroke-linecap="round"/>
+<path d="M393 336C421 326 433 341 429 356C411 358 397 350 393 336Z" fill="#4CAF50"/>
+<path d="M391 324C363 312 351 326 355 342C373 344 387 338 391 324Z" fill="#81C784"/>
+<path d="M394 298C386 278 398 266 410 268C412 282 404 294 394 298Z" fill="#2E7D32"/>
+</svg>
