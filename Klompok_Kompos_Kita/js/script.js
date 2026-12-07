@@ -78,11 +78,11 @@ function simpanData() {
   try {
     localStorage.setItem("kompos_kita_data", JSON.stringify(data));
   } catch (e) {
-    // kalau gagal menyimpan, abaikan
+    // kalau gagal menyimpan, itu abaikan
   }
 }
 
-// Total poin yang pernah didapat dari tukar sampah (untuk menentukan level)
+// Total poin yang pernah didapat dari tukar sampah (buat untuk menentukan level)
 function totalDidapat() {
   var total = 0;
   for (var i = 0; i < data.riwayat.length; i++) {
