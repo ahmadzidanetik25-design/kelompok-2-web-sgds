@@ -1,0 +1,70 @@
+:root {
+  --hijau: #2E7D32;
+  --hijau-gelap: #1B5E20;
+  --cokelat: #8D6E63;
+  --kuning: #F9A825;
+  --latar: #F1F8E9;
+  --bg: #FFFFFF;
+  --teks: #263238;
+  --abu: #607D8B;
+  --garis: #DCE8D2;
+  --on-hijau: #FFFFFF;
+}
+
+html {
+    scroll-padding-top: 84px;
+    padding-top: env(safe-area-inset-top, 0px);  /* Ruang Aman untuk Hp */
+    padding-bottom: env(safe-area-inset-bottom, 0px);  
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: var(--bg);
+    color: var(--teks);
+    font: 400 16px/1.6 'Poppins', system-ui, sans-serif;
+}
+
+/* semua judul pake font poppins */
+h1, h2, h3, h4, p{
+    font-family: 'Poppins', system-ui, sans-serif;
+    line-height: 1.25;
+    margin: 0 0 .5em;
+}
+
+/*buat judul h1*/
+h1 {
+    font-size: 48px;
+    font-weight: 700;
+}
+
+/*buat judul h2, "tentang publikasi ini"*/
+h2 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+/*buat subjudul h3*/
+h3 {
+    font-size: 36px;
+    font-weight: 600;
+}
+
+/*buat judul kecil yang di dalam kaertu*/
+.small {
+    font-size: 14px;
+    color: var(--abu);
+}
+
+/*garis kuning saaat element dipilih memakai tombol tab di keyboard*/
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+    outline: 3px solid var(--kuning);
+    outline-offset: 2px;
+}
