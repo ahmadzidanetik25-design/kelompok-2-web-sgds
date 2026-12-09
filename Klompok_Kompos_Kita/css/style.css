@@ -21,11 +21,17 @@
 
 .cta {
   display: flex;
+  gap: 12px;
   flex-wrap: wrap;
-  gap: 8px;
   margin-top: 24px;
 }
 
+.pills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-top: 24px;
+}
 .pills span {
   background: var(--latar);
   border: 1px solid var(--garis);
