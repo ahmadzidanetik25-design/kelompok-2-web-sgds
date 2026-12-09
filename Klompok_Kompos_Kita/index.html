@@ -5,9 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Kompos Kita - Bank Sampah Organik</title>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-<!-- Menghubungkan file CSS (urutan penting: base, component, style) -->
-<link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/component.css">
+<!-- Menghubungkan file CSS -->
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -19,15 +17,15 @@
 <section class="hero" id="beranda"><div class="wrap">
 <div class="grid">
 <div>
-<h1>Sisa Makanan Jangan Dibuang, <span class="hijau">Yuk Tukar Jadi Poin!</span></h1>
+<h1>Sisa Makanan Jangan Dibuang, <span style="color:var(--hijau)">Yuk Tukar Jadi Poin!</span></h1>
 <p>Mau dijemput ke rumah atau antar sendiri ke titik kumpul terdekat, semuanya gampang. Kumpulkan sampah organikmu dan nikmati poin yang didapatkan.</p>
 <div class="cta"><a class="btn gold" href="#kalkulator">Yuk, Hitung Tukar Poin</a><a class="btn ghost" href="#edukasi">Kenalan dengan Kompos</a></div>
 <div class="pills"><span>🌱 Peduli lingkungan</span><span>⭐ Dapat poin tiap setor</span><span>🛒 Bisa tukar kebutuhan rumah</span></div>
 </div>
 <div class="fig">
 <img src="assets/images/hero-kompos.svg" alt="Ilustrasi komposter dengan sisa sayur dan tanaman yang tumbuh">
-<div class="fchip kiri">🍂 Sisa dapur jadi kompos</div>
-<div class="fchip kanan">⭐ Setor, langsung dapat poin</div>
+<div class="fchip" style="left:0;top:12%">🍂 Sisa dapur jadi kompos</div>
+<div class="fchip" style="right:0;bottom:10%">⭐ Setor, langsung dapat poin</div>
 </div>
 </div>
 </div></section>
@@ -45,7 +43,7 @@
 <div class="card"><h4>Untuk masyarakat</h4><p class="small">Hemat beli pupuk, lingkungan lebih bersih, dan ada peluang usaha kompos.</p></div>
 </div>
 </div>
-<h3 id="sdgs" class="mt-xl">Kompos dan SDGs</h3>
+<h3 id="sdgs" style="margin-top:64px">Kompos dan SDGs</h3>
 <p class="sdg-intro">SDGs (Sustainable Development Goals) atau Tujuan Pembangunan Berkelanjutan adalah 17 tujuan global yang disepakati negara-negara anggota PBB pada 2015, dengan target tercapai pada 2030. Tujuannya satu: kehidupan yang lebih baik bagi semua orang tanpa merusak bumi. Mengompos di rumah ikut menyumbang pada lima tujuan berikut.</p>
 <div class="sdg">
 <div class="card"><span class="tag s2">SDG 2</span><h4>Tanpa kelaparan</h4><p class="small">Kompos menyuburkan tanah sehingga pertanian dan kebun pangan keluarga lebih produktif tanpa bergantung penuh pada pupuk kimia.</p></div>
@@ -95,13 +93,13 @@
 <div class="total"><span>Total berat</span><span class="n" id="rp">0 kg</span></div>
 <label class="chk"><input type="checkbox" id="rapi"> Sampah sudah terpilah rapi (+20 poin)</label>
 <div class="total"><span>Poin</span><span class="pts" id="poinTotal">0</span></div>
-<div class="acts polos"><button class="btn gold" id="simpan" type="button">Tukar sekarang</button><button class="btn ghost" id="reset" type="button">Kosongkan</button></div>
+<div class="acts" style="border:0;padding-top:12px"><button class="btn gold" id="simpan" type="button">Tukar sekarang</button><button class="btn ghost" id="reset" type="button">Kosongkan</button></div>
 </div>
 </div></section>
 
 <section class="alt" id="edukasi"><div class="wrap">
 <h2>Edukasi dan tips memilah sampah organik</h2>
-<p class="small batas-teks">Kompos yang bagus dimulai dari sampah yang dipilah dengan benar. Pelajari cara membedakan jenis sampah dan membiasakan diri memilah dari dapur sendiri.</p>
+<p class="small" style="max-width:68ch">Kompos yang bagus dimulai dari sampah yang dipilah dengan benar. Pelajari cara membedakan jenis sampah dan membiasakan diri memilah dari dapur sendiri.</p>
 
 <h3 class="sub">Mengapa sampah perlu dipilah?</h3>
 <div class="tips">
@@ -112,7 +110,7 @@
 </div>
 
 <h3 class="sub">Kenali sampah organik</h3>
-<div class="pl rapat">
+<div class="pl" style="margin-top:0">
 <div class="card"><h4>Apa itu sampah organik?</h4>
 <p class="small">Sisa makhluk hidup, baik tumbuhan maupun hewan, yang mudah membusuk dan diurai secara alami oleh mikroorganisme tanah.</p>
 <ul class="cl">
@@ -131,7 +129,7 @@
 <li>Dibuat Eco-Enzyme sebagai pembersih alami</li>
 <li>Disetor ke bank sampah organik kami dan ditukar poin</li>
 </ul>
-<p class="small mt-sm">Untuk kompos rumahan, hindari daging, tulang, ikan, dan makanan berminyak karena mengundang hama dan bau.</p></div>
+<p class="small" style="margin-top:12px">Untuk kompos rumahan, hindari daging, tulang, ikan, dan makanan berminyak karena mengundang hama dan bau.</p></div>
 </div>
 
 <h3 class="sub">Langkah mudah memilah sampah</h3>
@@ -179,7 +177,7 @@
 <div>
 <h2>Hubungi kami</h2>
 <p>Senin–Sabtu, 08.00–16.00 WIB<br>Jl. Cipete No. 3, Bandung</p>
-<a class="btn" href="https://wa.me/628888888888" target="_blank" rel="noopener">Chat WhatsApp</a>
+<a class="btn" href="https://wa.me/628888288988" target="_blank" rel="noopener">Chat WhatsApp</a>
 </div>
 <div class="card form">
 <div><label for="n">Nama</label><input id="n" type="text"></div>
@@ -194,7 +192,7 @@
 <div><div class="flogo">Kompos Kita</div><p>Bank sampah organik untuk lingkungan yang bersih. Pilah, setor, dan tukar sampah dapurmu jadi poin.</p></div>
 <div><h4>Menu</h4><ul><li><a href="#beranda">Beranda</a></li><li><a href="#tentang">Tentang</a></li><li><a href="#harga">Poin Bahan</a></li><li><a href="#kalkulator">Kalkulator</a></li><li><a href="#edukasi">Edukasi</a></li><li><a href="#layanan">Layanan</a></li><li><a href="#kontak">Kontak</a></li></ul></div>
 <div><h4>Layanan</h4><ul><li>Jemput sampah organik</li><li>Jual kompos dan pupuk cair</li><li>Komposter dan aktivator</li><li>Workshop</li><li>Konsultasi</li></ul></div>
-<div><h4>Kontak</h4><ul><li>Jl. Cipete No. 3, Bandung</li><li>Senin–Sabtu, 08.00–16.00 WIB</li><li>WhatsApp: 0888-888-8888</li></ul></div>
+<div><h4>Kontak</h4><ul><li>Jl. Cipete No. 3, Bandung</li><li>Senin–Sabtu, 08.00–15.00 WIB</li><li>WhatsApp: 0888-848-8988</li></ul></div>
 </div>
 <div class="fbot">© 2026 Kompos Kita. Contoh desain untuk tugas web design.</div>
 </div></footer>
@@ -208,7 +206,7 @@
 </div></div>
 <div class="toast" id="toast" role="status" hidden></div>
 
-<!-- Menghubungkan file JavaScript (ditaruh paling bawah supaya semua elemen sudah ada) -->
+<!-- Menghubungkan file JavaScript (ditaruh paling bawah supaya mudah di cari) -->
 <script src="js/script.js"></script>
 </body>
 </html>

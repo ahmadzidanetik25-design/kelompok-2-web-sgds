@@ -1,14 +1,4 @@
-/* =====================================================
-   script.js - Kompos Kita
-   Isi file ini:
-   1. Data bahan dan hadiah
-   2. Penyimpanan data di browser
-   3. Kartu "Poin Bahan"
-   4. Kalkulator tukar poin
-   5. Kotak poin (riwayat dan tukar barang)
-   ===================================================== */
-
-/* ---------- 1. DATA ---------- */
+/* DATA */
 
 // Kategori bahan organik
 var GRUP = [
@@ -52,7 +42,7 @@ var HADIAH = [
 
 var BONUS_RAPI = 20;   // bonus poin kalau sampah terpilah rapi
 
-/* ---------- 2. PENYIMPANAN DATA ---------- */
+/* PENYIMPANAN DATA  */
 
 // data.riwayat berisi catatan tukar sampah dan tukar barang
 var data = { riwayat: [] };
@@ -130,7 +120,7 @@ function aman(teks) {
   });
 }
 
-/* ---------- 3. KARTU POIN BAHAN ---------- */
+/*  KARTU POIN BAHAN  */
 
 function buatKartuBahan() {
   var html = "";
@@ -163,7 +153,7 @@ $("grupHarga").onclick = function (e) {
   $("kg").focus({ preventScroll: true });
 };
 
-/* ---------- 4. KALKULATOR ---------- */
+/*  KALKULATOR  */
 
 var daftarTukar = [];   // bahan yang sudah ditambahkan, contoh: { i: 3, kg: 2 }
 
@@ -210,7 +200,7 @@ function tampilkanDaftar() {
 
 $("tambah").onclick = function () {
   var kg = parseFloat($("kg").value);
-  if (!(kg > 0)) { return; }   // abaikan kalau berat kosong atau 0
+  if (!(kg > 0)) { return; }   // abaikan kalO berat kosong atau 0
   daftarTukar.push({ i: Number($("bahan").value), kg: kg });
   tampilkanDaftar();
 };
@@ -248,7 +238,7 @@ $("simpan").onclick = function () {
   tampilkanPesan("Tukar berhasil. +" + poin + " poin");
 };
 
-/* ---------- 5. KOTAK POIN (di menu atas) ---------- */
+/* KOTAK POIN (di menu atas)  */
 
 var jenisAktif = 0;   // jenis barang yang sedang dipilih di tab "Tukar poin"
 
@@ -365,7 +355,7 @@ $("hapus").onclick = function () {
   this.textContent = "Hapus semua riwayat";
 };
 
-/* ---------- 6. MULAI ---------- */
+/*   MULAI  */
 // Dijalankan sekali saat halaman dibuka
 muatData();
 buatKartuBahan();
