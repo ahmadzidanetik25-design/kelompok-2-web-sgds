@@ -1,17 +1,27 @@
-/*tombol hijau. gaya dasar  sema tombol */
+/* =====================================================
+   component.css - Kompos Kita
+   Komponen yang dipakai berulang:
+   1. Tombol           5. Daftar, total, dan poin
+   2. Header dan menu  6. Formulir
+   3. Kartu dan chip   7. Jendela Poin Saya dan pesan kecil
+   4. Catatan dan tag  8. Footer
+   ===================================================== */
+
+/* ---------- 1. TOMBOL ---------- */
+
+/* Gaya dasar semua tombol (hijau) */
 .btn {
-    display: inline-block;
-    background: var(--hijau);
-    color: var(--on-hijau);
-    padding: 12px 24px;
-    border-radius: 8px;
-    font:500 16px 'inter', system-ui, sans-serif;
-    text-decoration: none;
-    border: 0;
-    cursor: pointer;
+  display: inline-block;
+  background: var(--hijau);
+  color: var(--on-hijau);
+  padding: 12px 24px;
+  border-radius: 8px;
+  font: 500 16px 'Inter', Arial, sans-serif;
+  text-decoration: none;
+  border: 0;
+  cursor: pointer;
 }
 
-/* Tombol jadi hijau gelap saat disorot kursor */
 .btn:hover {
   background: var(--hijau-gelap);
 }
@@ -19,61 +29,88 @@
 /* Tombol kuning, contoh: "Yuk, Hitung Tukar Poin" */
 .btn.gold {
   background: var(--kuning);
-  color: #263238;
+  color: var(--teks);
 }
 
-/* Kuning lebih gelap saat disorot */
 .btn.gold:hover {
-  background: #e39a14;
+  background: #E39A14;
 }
 
-/* Tombol putih dengan garis hijau */
+/* Tombol bening dengan garis hijau */
 .btn.ghost {
   background: transparent;
   color: var(--hijau);
   border: 2px solid var(--hijau);
 }
 
-/* Baris tombol di bagian bawah kartu poin bahan */
-.acts {
-  display: flex;
-  gap: 10px;
-  border-top: 1px solid var(--garis);
-  padding-top: 16px;
-  flex-wrap: wrap;
+.btn.ghost:hover {
+  background: var(--latar);
 }
 
-/* Tombol di dalam kartu dibuat sedikit lebih kecil */
-.acts .btn {
-  padding: 11px 16px;
-  font-size: 15px;
-  border-radius: 10px;
-}
-
-/* Tombol putih bergaris abu, dipakai untuk "Tukar" yang belum bisa diklik */
+/* Tombol putih bergaris, dipakai untuk "Tukar" yang belum bisa diklik */
 .btn.line {
   background: var(--bg);
   color: var(--teks);
   border: 1px solid var(--garis);
 }
 
-/* Latar hijau muda saat disorot */
 .btn.line:hover {
   background: var(--latar);
 }
 
-/* Tombol yang dinonaktifkan tampil pudar */
+/* Tombol nonaktif tampil pudar */
 .btn[disabled] {
   opacity: .5;
   cursor: not-allowed;
 }
 
+/* Baris tombol di bagian bawah kartu */
+.acts {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--garis);
+  padding-top: 16px;
+}
 
-/* ---------- MENU DAN KOTAK POIN ---------- */
+.acts .btn {
+  padding: 11px 16px;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+/* Baris tombol tanpa garis atas (kalkulator) */
+.acts.polos {
+  border-top: 0;
+  padding-top: 12px;
+}
+
+/* ---------- 2. HEADER DAN MENU ---------- */
+
+header {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  background: var(--bg);
+  border-bottom: 1px solid var(--garis);
+  box-shadow: 0 2px 8px rgba(38, 50, 56, .06);
+  z-index: 20;
+}
+
+header .wrap {
+  max-width: 1200px;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  height: 68px;
+}
 
 /* Tulisan "Kompos Kita" di pojok kiri */
 .logo {
-  font: 700 20px 'Poppins', sans-serif;
+  font: 700 20px 'Poppins', Arial, sans-serif;
   color: var(--hijau);
   text-decoration: none;
 }
@@ -100,9 +137,410 @@
   background: var(--bg);
 }
 
-/* Kotak menu jadi hijau saat disorot  kursor*/
 .menu a:hover {
   background: var(--hijau);
-  color: #ffffff;
   border-color: var(--hijau);
+  color: #FFFFFF;
+}
+
+/* Kotak "Poin Saya" (kuning) di ujung menu */
+.poinbtn {
+  position: sticky;
+  right: 0;
+  background: var(--kuning);
+  color: var(--teks);
+  border: 0;
+  border-radius: 8px;
+  padding: 7px 14px;
+  font: 600 15px 'Poppins', Arial, sans-serif;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.poinbtn:hover {
+  background: #E39A14;
+}
+
+.poinbtn b {
+  font-weight: 700;
+}
+
+/* ---------- 3. KARTU DAN CHIP ---------- */
+
+.card {
+  background: var(--bg);
+  border: 1px solid var(--garis);
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* Label bulat kecil, contoh: "3 Jenis Sampah" */
+.chip {
+  display: inline-block;
+  background: var(--latar);
+  font: 600 14px 'Poppins', Arial, sans-serif;
+  padding: 6px 14px;
+  border-radius: 99px;
+  margin: 12px 0 0;
+}
+
+/* ---------- 4. CATATAN DAN TAG ---------- */
+
+.note {
+  margin-top: 28px;
+  padding: 20px 24px;
+  border-left: 4px solid var(--hijau);
+  background: var(--latar);
+  border-radius: 0 12px 12px 0;
+}
+
+/* Label nomor SDG */
+.tag {
+  align-self: flex-start;
+  font: 600 14px 'Poppins', Arial, sans-serif;
+  padding: 4px 12px;
+  border-radius: 6px;
+  color: var(--teks);
+}
+
+.s2 {
+  background: #DDA63A;
+}
+
+.s11 {
+  background: #FD9D24;
+}
+
+.s12 {
+  background: #BF8B2E;
+}
+
+.s13 {
+  background: #3F7E44;
+  color: #FFFFFF;
+}
+
+.s15 {
+  background: #56C02B;
+}
+
+/* ---------- 5. DAFTAR, TOTAL, DAN POIN ---------- */
+
+/* Daftar bergaris putus-putus */
+.list {
+  margin: 16px 0;
+  padding: 0;
+  list-style: none;
+}
+
+.list li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed var(--garis);
+}
+
+/* Daftar centang (✓) dan silang (✕) */
+.cl {
+  list-style: none;
+  padding: 0;
+  margin: 12px 0 0;
+}
+
+.cl li {
+  padding: 6px 0 6px 26px;
+  position: relative;
+  font-size: 15px;
+}
+
+.cl li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--hijau);
+  font-weight: 700;
+}
+
+.cl.no li::before {
+  content: "✕";
+  color: #B3261E;
+}
+
+/* Baris total di kalkulator */
+.total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  font: 600 18px 'Poppins', Arial, sans-serif;
+}
+
+.total span.n {
+  font-size: 30px;
+  color: var(--hijau);
+}
+
+/* Tulisan poin berwarna cokelat tua */
+.pts {
+  color: #8A5A00;
+  font-weight: 500;
+}
+
+/* ---------- 6. FORMULIR ---------- */
+
+.calc label,
+.form label {
+  display: block;
+  font-weight: 500;
+  margin: 0 0 4px;
+}
+
+.calc select,
+.calc input,
+.form input,
+.form textarea {
+  width: 100%;
+  padding: 11px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--teks);
+  font: 400 16px 'Inter', Arial, sans-serif;
+}
+
+/* Kotak centang "terpilah rapi" */
+.chk {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  margin: 12px 0 6px;
+  font-size: 15px;
+}
+
+.calc .chk input {
+  width: 18px;
+  height: 18px;
+}
+
+/* ---------- 7. JENDELA POIN SAYA DAN PESAN KECIL ---------- */
+
+/* Latar gelap di belakang jendela */
+.ov {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, .45);
+  display: grid;
+  place-items: center;
+  z-index: 50;
+  padding: 16px;
+}
+
+.ov[hidden] {
+  display: none;
+}
+
+.modal {
+  background: var(--bg);
+  border-radius: 16px;
+  width: 100%;
+  max-width: 560px;
+  max-height: 85vh;
+  overflow: auto;
+  padding: 24px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, .25);
+}
+
+.mh {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.mh h3 {
+  margin: 0;
+}
+
+/* Tombol silang untuk menutup */
+.x {
+  background: var(--latar);
+  border: 0;
+  border-radius: 8px;
+  width: 36px;
+  height: 36px;
+  font-size: 16px;
+  cursor: pointer;
+  color: var(--teks);
+}
+
+/* Kotak total poin */
+.saldo {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  background: var(--latar);
+  border-radius: 12px;
+  padding: 14px 18px;
+  margin: 16px 0;
+}
+
+.saldo b {
+  font: 700 30px 'Poppins', Arial, sans-serif;
+  color: var(--hijau);
+}
+
+/* Tab "Riwayat tukar" dan "Tukar poin" */
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid var(--garis);
+  background: var(--bg);
+  color: var(--teks);
+  border-radius: 10px;
+  font: 500 15px 'Inter', Arial, sans-serif;
+  cursor: pointer;
+}
+
+.tabs button[aria-selected="true"] {
+  background: var(--hijau);
+  color: #FFFFFF;
+  border-color: var(--hijau);
+}
+
+/* Satu baris riwayat atau barang */
+.rw {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--garis);
+}
+
+.up {
+  color: var(--hijau);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.down {
+  color: var(--cokelat);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Tombol teks "Hapus semua riwayat" */
+.lnk {
+  background: none;
+  border: 0;
+  color: var(--abu);
+  font: 400 14px 'Inter', Arial, sans-serif;
+  text-decoration: underline;
+  cursor: pointer;
+  margin-top: 16px;
+  padding: 0;
+}
+
+/* Tombol jenis barang */
+.kats {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.kat {
+  padding: 8px 14px;
+  border: 1px solid var(--garis);
+  background: var(--bg);
+  color: var(--teks);
+  border-radius: 8px;
+  font: 500 14px 'Inter', Arial, sans-serif;
+  cursor: pointer;
+}
+
+.kat[aria-pressed="true"] {
+  background: var(--hijau);
+  color: #FFFFFF;
+  border-color: var(--hijau);
+}
+
+/* Pesan kecil yang muncul sebentar di bawah layar */
+.toast {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  background: var(--hijau-gelap);
+  color: #FFFFFF;
+  padding: 12px 20px;
+  border-radius: 10px;
+  z-index: 60;
+  font-size: 15px;
+}
+
+.toast[hidden] {
+  display: none;
+}
+
+/* ---------- 8. FOOTER ---------- */
+
+footer {
+  background: var(--hijau-gelap);
+  color: #FFFFFF;
+  padding: 48px 0 24px;
+  font-size: 14px;
+}
+
+.fgrid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1.2fr 1.4fr;
+  gap: 32px;
+}
+
+.flogo {
+  font: 700 22px 'Poppins', Arial, sans-serif;
+  margin-bottom: 8px;
+}
+
+footer h4 {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+footer ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+footer li {
+  padding: 3px 0;
+}
+
+footer a {
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+footer p {
+  margin: 0;
+  max-width: 34ch;
+  opacity: .92;
+}
+
+.fbot {
+  border-top: 1px solid rgba(255, 255, 255, .25);
+  margin-top: 32px;
+  padding-top: 16px;
+  opacity: .85;
 }

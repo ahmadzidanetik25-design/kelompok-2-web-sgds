@@ -1,3 +1,5 @@
+/* VARIABEL WARNA  */
+
 :root {
   --hijau: #2E7D32;
   --hijau-gelap: #1B5E20;
@@ -11,60 +13,137 @@
   --on-hijau: #FFFFFF;
 }
 
-html {
-    scroll-padding-top: 84px;
-    padding-top: env(safe-area-inset-top, 0px);  /* Ruang Aman untuk Hp */
-    padding-bottom: env(safe-area-inset-bottom, 0px);  
-}
+/* RESET DAN DASAR  */
 
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-padding-top: 84px;                         /* supaya judul tidak tertutup menu saat pindah bagian */
+  padding-top: env(safe-area-inset-top, 0px);       /* ruang aman untuk HP berponi */
+  padding-bottom: env(safe-area-inset-bottom, 0px);
 }
 
 body {
-    margin: 0;
-    background-color: var(--bg);
-    color: var(--teks);
-    font: 400 16px/1.6 'Poppins', system-ui, sans-serif;
+  margin: 0;
+  background: var(--bg);
+  color: var(--teks);
+  font: 400 16px/1.6 'Inter', Arial, sans-serif;    /* font isi: Inter, cadangan Arial */
 }
 
-/* semua judul pake font poppins */
-h1, h2, h3, h4, p{
-    font-family: 'Poppins', system-ui, sans-serif;
-    line-height: 1.25;
-    margin: 0 0 .5em;
+/* Menutup area poni di HP supaya konten tidak terlihat di belakangnya */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  background: var(--bg);
+  z-index: 30;
 }
 
-/*buat judul h1*/
+/* ---------- 3. JUDUL DAN TEKS ---------- */
+
+/* Semua judul memakai Poppins (cadangan Arial) */
+h1,
+h2,
+h3,
+h4 {
+  font-family: 'Poppins', Arial, sans-serif;
+  line-height: 1.25;
+  margin: 0 0 .5em;
+}
+
 h1 {
-    font-size: 48px;
-    font-weight: 700;
+  font-size: 48px;
+  font-weight: 700;
 }
 
-/*buat judul h2, "tentang publikasi ini"*/
 h2 {
-    font-size: 36px;
-    font-weight: 600;
+  font-size: 36px;
+  font-weight: 600;
 }
 
-/*buat subjudul h3*/
 h3 {
-    font-size: 36px;
-    font-weight: 600;
+  font-size: 24px;
+  font-weight: 600;
 }
 
-/*buat judul kecil yang di dalam kaertu*/
+h4 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Paragraf memakai font isi (Inter) dan jarak baris longgar */
+p {
+  margin: 0 0 1em;
+}
+
+a {
+  color: var(--hijau);
+}
+
+img {
+  max-width: 100%;
+}
+
+/* Teks kecil abu-abu, dipakai di dalam kartu */
 .small {
-    font-size: 14px;
-    color: var(--abu);
+  font-size: 14px;
+  color: var(--abu);
 }
 
-/*garis kuning saaat element dipilih memakai tombol tab di keyboard*/
+/* ---------- 4. TATA LETAK UMUM ---------- */
+
+/* Pembungkus isi: lebar maksimal 1080 px dan di tengah */
+.wrap {
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+section {
+  padding: 72px 0;
+}
+
+/* Bagian berlatar putih dengan garis atas dan bawah */
+section.alt {
+  background: var(--bg);
+  border-top: 1px solid var(--garis);
+  border-bottom: 1px solid var(--garis);
+}
+
+/* ---------- 5. AKSESIBILITAS ---------- */
+
+/* Garis kuning saat elemen dipilih dengan tombol Tab di keyboard */
 a:focus-visible,
 button:focus-visible,
-input:focus-visible,
 select:focus-visible,
+input:focus-visible,
 textarea:focus-visible {
-    outline: 3px solid var(--kuning);
-    outline-offset: 2px;
+  outline: 3px solid var(--kuning);
+  outline-offset: 2px;
+}
+
+/* ---------- 6. KELAS BANTU ---------- */
+/* Dipakai di HTML sebagai pengganti atribut style="..." */
+
+.hijau {
+  color: var(--hijau);
+}
+
+.mt-0 {
+  margin-top: 0;
+}
+
+.mt-sm {
+  margin-top: 12px;
+}
+
+.mt-xl {
+  margin-top: 64px;
+}
+
+.batas-teks {
+  max-width: 68ch;
 }
