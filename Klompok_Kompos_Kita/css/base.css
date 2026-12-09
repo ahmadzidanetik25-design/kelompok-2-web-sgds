@@ -13,7 +13,7 @@
   --on-hijau: #FFFFFF;
 }
 
-/* RESET DAN DASAR  */
+            /* RESET DAN DASAR  */
 
 * {
   box-sizing: border-box;
@@ -42,7 +42,7 @@ body::before {
   z-index: 30;
 }
 
-/* ---------- 3. JUDUL DAN TEKS ---------- */
+          /*  JUDUL DAN TEKS  */
 
 /* Semua judul memakai Poppins (cadangan Arial) */
 h1,
@@ -93,7 +93,7 @@ img {
   color: var(--abu);
 }
 
-/* ---------- 4. TATA LETAK UMUM ---------- */
+              /* TATA LETAK UMUM */
 
 /* Pembungkus isi: lebar maksimal 1080 px dan di tengah */
 .wrap {
@@ -113,8 +113,7 @@ section.alt {
   border-bottom: 1px solid var(--garis);
 }
 
-/* ---------- 5. AKSESIBILITAS ---------- */
-
+          /*  AKSESIBILITAS  */
 /* Garis kuning saat elemen dipilih dengan tombol Tab di keyboard */
 a:focus-visible,
 button:focus-visible,
@@ -125,8 +124,8 @@ textarea:focus-visible {
   outline-offset: 2px;
 }
 
-/* ---------- 6. KELAS BANTU ---------- */
-/* Dipakai di HTML sebagai pengganti atribut style="..." */
+            /* KELAS BANTU */
+/* Dipake di HTML sebagai pengganti atribut style="..." */
 
 .hijau {
   color: var(--hijau);

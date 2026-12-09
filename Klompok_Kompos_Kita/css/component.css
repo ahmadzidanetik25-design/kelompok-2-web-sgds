@@ -1,15 +1,6 @@
-/* =====================================================
-   component.css - Kompos Kita
-   Komponen yang dipakai berulang:
-   1. Tombol           5. Daftar, total, dan poin
-   2. Header dan menu  6. Formulir
-   3. Kartu dan chip   7. Jendela Poin Saya dan pesan kecil
-   4. Catatan dan tag  8. Footer
-   ===================================================== */
+           /* TOMBOL  */
 
-/* ---------- 1. TOMBOL ---------- */
-
-/* Gaya dasar semua tombol (hijau) */
+/* gaya dasar semua tombol berwarna (hijau) */
 .btn {
   display: inline-block;
   background: var(--hijau);
@@ -36,7 +27,7 @@
   background: #E39A14;
 }
 
-/* Tombol bening dengan garis hijau */
+/* Tombol transparan dengan garis hijau */
 .btn.ghost {
   background: transparent;
   color: var(--hijau);
@@ -79,13 +70,13 @@
   border-radius: 10px;
 }
 
-/* Baris tombol tanpa garis atas (kalkulator) */
+/* Baris tombol tanpa garis diatas (kalkulator) */
 .acts.polos {
   border-top: 0;
   padding-top: 12px;
 }
 
-/* ---------- 2. HEADER DAN MENU ---------- */
+          /* HEADER DAN MENU  */
 
 header {
   position: sticky;
@@ -108,14 +99,14 @@ nav {
   height: 68px;
 }
 
-/* Tulisan "Kompos Kita" di pojok kiri */
+/* Tulisan "Kompos Kita" di pojok atas kiri */
 .logo {
   font: 700 20px 'Poppins', Arial, sans-serif;
   color: var(--hijau);
   text-decoration: none;
 }
 
-/* Wadah semua kotak menu */
+/* semua kotak menu */
 .menu {
   display: flex;
   align-items: center;
@@ -124,7 +115,7 @@ nav {
   padding: 4px 2px;
 }
 
-/* Satu kotak menu (Beranda, Tentang, dan seterusnya) */
+/* Satu kotak menu (Beranda, Tentang, dll) */
 .menu a {
   font-size: 15px;
   font-weight: 500;
@@ -143,7 +134,7 @@ nav {
   color: #FFFFFF;
 }
 
-/* Kotak "Poin Saya" (kuning) di ujung menu */
+/* Kotak "Poin Saya" (warna kuning) di kanan atas */
 .poinbtn {
   position: sticky;
   right: 0;
@@ -165,7 +156,7 @@ nav {
   font-weight: 700;
 }
 
-/* ---------- 3. KARTU DAN CHIP ---------- */
+          /*  KARTU DAN CHIP  */
 
 .card {
   background: var(--bg);
@@ -174,7 +165,7 @@ nav {
   padding: 24px;
 }
 
-/* Label bulat kecil, contoh: "3 Jenis Sampah" */
+/* Label lingkaran kecil, "3 Jenis Sampah" */
 .chip {
   display: inline-block;
   background: var(--latar);
@@ -184,7 +175,7 @@ nav {
   margin: 12px 0 0;
 }
 
-/* ---------- 4. CATATAN DAN TAG ---------- */
+          /*  CATATAN DAN TAG  */
 
 .note {
   margin-top: 28px;
@@ -194,7 +185,7 @@ nav {
   border-radius: 0 12px 12px 0;
 }
 
-/* Label nomor SDG */
+/* Label nomor SDGS */
 .tag {
   align-self: flex-start;
   font: 600 14px 'Poppins', Arial, sans-serif;
@@ -224,9 +215,9 @@ nav {
   background: #56C02B;
 }
 
-/* ---------- 5. DAFTAR, TOTAL, DAN POIN ---------- */
+        /*  DAFTAR, TOTAL, DAN POIN  */
 
-/* Daftar bergaris putus-putus */
+/* daftar yang garisnya putus-putus */
 .list {
   margin: 16px 0;
   padding: 0;
@@ -285,7 +276,7 @@ nav {
   font-weight: 500;
 }
 
-/* ---------- 6. FORMULIR ---------- */
+          /*  FORMULIR  */
 
 .calc label,
 .form label {
@@ -321,7 +312,7 @@ nav {
   height: 18px;
 }
 
-/* ---------- 7. JENDELA POIN SAYA DAN PESAN KECIL ---------- */
+          /* JENDELA POIN SAYA DAN PESAN KECIL */
 
 /* Latar gelap di belakang jendela */
 .ov {
@@ -488,7 +479,7 @@ nav {
   display: none;
 }
 
-/* ---------- 8. FOOTER ---------- */
+          /*  FOOTER  */
 
 footer {
   background: var(--hijau-gelap);
