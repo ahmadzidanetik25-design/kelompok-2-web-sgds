@@ -1,0 +1,108 @@
+/*tombol hijau. gaya dasar  sema tombol */
+.btn {
+    display: inline-block;
+    background: var(--hijau);
+    color: var(--on-hijau);
+    padding: 12px 24px;
+    border-radius: 8px;
+    font:500 16px 'inter', system-ui, sans-serif;
+    text-decoration: none;
+    border: 0;
+    cursor: pointer;
+}
+
+/* Tombol jadi hijau gelap saat disorot kursor */
+.btn:hover {
+  background: var(--hijau-gelap);
+}
+
+/* Tombol kuning, contoh: "Yuk, Hitung Tukar Poin" */
+.btn.gold {
+  background: var(--kuning);
+  color: #263238;
+}
+
+/* Kuning lebih gelap saat disorot */
+.btn.gold:hover {
+  background: #e39a14;
+}
+
+/* Tombol putih dengan garis hijau */
+.btn.ghost {
+  background: transparent;
+  color: var(--hijau);
+  border: 2px solid var(--hijau);
+}
+
+/* Baris tombol di bagian bawah kartu poin bahan */
+.acts {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid var(--garis);
+  padding-top: 16px;
+  flex-wrap: wrap;
+}
+
+/* Tombol di dalam kartu dibuat sedikit lebih kecil */
+.acts .btn {
+  padding: 11px 16px;
+  font-size: 15px;
+  border-radius: 10px;
+}
+
+/* Tombol putih bergaris abu, dipakai untuk "Tukar" yang belum bisa diklik */
+.btn.line {
+  background: var(--bg);
+  color: var(--teks);
+  border: 1px solid var(--garis);
+}
+
+/* Latar hijau muda saat disorot */
+.btn.line:hover {
+  background: var(--latar);
+}
+
+/* Tombol yang dinonaktifkan tampil pudar */
+.btn[disabled] {
+  opacity: .5;
+  cursor: not-allowed;
+}
+
+
+/* ---------- MENU DAN KOTAK POIN ---------- */
+
+/* Tulisan "Kompos Kita" di pojok kiri */
+.logo {
+  font: 700 20px 'Poppins', sans-serif;
+  color: var(--hijau);
+  text-decoration: none;
+}
+
+/* Wadah semua kotak menu */
+.menu {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+  padding: 4px 2px;
+}
+
+/* Satu kotak menu (Beranda, Tentang, dan seterusnya) */
+.menu a {
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--teks);
+  text-decoration: none;
+  white-space: nowrap;
+  padding: 8px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  background: var(--bg);
+}
+
+/* Kotak menu jadi hijau saat disorot  kursor*/
+.menu a:hover {
+  background: var(--hijau);
+  color: #ffffff;
+  border-color: var(--hijau);
+}
