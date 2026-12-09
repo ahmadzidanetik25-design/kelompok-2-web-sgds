@@ -1,1 +1,1 @@
-# kelompok-2-web-sgds
+# kelompok-2-web-Kompos-Kita
